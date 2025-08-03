@@ -1,0 +1,1845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Ezzat Ibrahim | Computer Engineering Innovator</title>
+    <meta name="description" content="Computer Engineering Student | AI/ML Specialist | Embedded Systems Expert | TinyML Developer | Harvard Certified">
+    
+    <!-- Preload Resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    
+    <!-- Advanced Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/components.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- SEO & Social Meta -->
+    <meta property="og:title" content="Mahmoud Ezzat Ibrahim - Computer Engineering Portfolio">
+    <meta property="og:description" content="Harvard-certified TinyML Developer | AI/ML Specialist | Embedded Systems Expert">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mahmoud Ezzat Ibrahim - Computer Engineering Portfolio">
+    <meta name="twitter:description" content="Harvard-certified TinyML Developer | AI/ML Specialist | Embedded Systems Expert">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mahmoud Ezzat Ibrahim",
+        "jobTitle": "Computer Engineering Student",
+        "url": "https://mahmoudezzat.netlify.app",
+        "email": "mahmoudezzat.ebrahim@gmail.com",
+        "telephone": "(+20)1060997561",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Hadayek Al Ahram",
+            "addressRegion": "Giza",
+            "addressCountry": "Egypt"
+        },
+        "sameAs": [
+            "https://linkedin.com/in/eng-mahmoud-ezzat/",
+            "https://github.com/galaxythereal",
+            "https://kaggle.com/galaxythereal"
+        ],
+        "alumniOf": "Menoufia University",
+        "hasCredential": ["Harvard TinyML Certificate", "QNX Real-Time Programming"]
+    }
+    </script>
+</head>
+<body>
+    <!-- Advanced Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-container">
+            <div class="neural-network">
+                <div class="node-layer">
+                    <div class="node"></div>
+                    <div class="node"></div>
+                    <div class="node"></div>
+                </div>
+                <div class="node-layer">
+                    <div class="node"></div>
+                    <div class="node"></div>
+                    <div class="node"></div>
+                    <div class="node"></div>
+                </div>
+                <div class="node-layer">
+                    <div class="node"></div>
+                    <div class="node"></div>
+                </div>
+            </div>
+            <div class="loading-text">
+                <span class="loading-name">Mahmoud Ezzat Ibrahim</span>
+                <span class="loading-title">Initializing Portfolio...</span>
+            </div>
+            <div class="loading-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span class="progress-text">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor Follower -->
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-morphism" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-container">
+                    <span class="logo-initials">MEI</span>
+                    <div class="logo-text">
+                        <span class="logo-name">Mahmoud Ezzat</span>
+                        <span class="logo-subtitle">Computer Engineer</span>
+                    </div>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <div class="nav-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <span>Home</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-section="about">
+                        <div class="nav-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <span>About</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#expertise" class="nav-link" data-section="expertise">
+                        <div class="nav-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span>Expertise</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" data-section="projects">
+                        <div class="nav-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <span>Projects</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#achievements" class="nav-link" data-section="achievements">
+                        <div class="nav-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <span>Awards</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <div class="nav-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <span>Contact</span>
+                        <div class="nav-indicator"></div>
+                    </a>
+                </li>
+            </ul>
+            
+            <!-- Theme Toggle -->
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-greeting" data-aos="fade-up">
+                        <span class="greeting-text">Hello, I'm</span>
+                    </div>
+                    
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                        <span class="title-main">Mahmoud Ezzat</span>
+                        <span class="title-last">Ibrahim</span>
+                    </h1>
+                    
+                    <div class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">
+                        <div class="typewriter">
+                            <span class="typewriter-text"></span>
+                            <span class="cursor">|</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-badges" data-aos="fade-up" data-aos-delay="600">
+                        <div class="badge harvard-badge">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Harvard Certified</span>
+                        </div>
+                        <div class="badge gpa-badge">
+                            <i class="fas fa-star"></i>
+                            <span>3.54 GPA</span>
+                        </div>
+                        <div class="badge competition-badge">
+                            <i class="fas fa-trophy"></i>
+                            <span>MTC-AIC3 Finalist</span>
+                        </div>
+                    </div>
+                    
+                    <p class="hero-description" data-aos="fade-up" data-aos-delay="800">
+                        Computer Engineering student at <strong>Menoufia University</strong> specializing in 
+                        <strong>AI/ML systems</strong> and <strong>embedded edge computing</strong>. 
+                        Harvard-certified in TinyML with expertise in deploying intelligent systems 
+                        at the intersection of machine learning and embedded computing.
+                    </p>
+                    
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="93">0</div>
+                            <div class="stat-label">% EEG Accuracy</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="99">0</div>
+                            <div class="stat-label">% OMR Precision</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">Major Certifications</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="120">0</div>
+                            <div class="stat-label">Team Members Led</div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-cta" data-aos="fade-up" data-aos-delay="1200">
+                        <a href="#projects" class="cta-button primary">
+                            <span class="btn-text">Explore My Work</span>
+                            <div class="btn-icon">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                            <div class="btn-ripple"></div>
+                        </a>
+                        
+                        <a href="assets/resume/Mahmoud_Ezzat_Ibrahim_Resume.pdf" class="cta-button secondary" target="_blank">
+                            <span class="btn-text">Download CV</span>
+                            <div class="btn-icon">
+                                <i class="fas fa-download"></i>
+                            </div>
+                            <div class="btn-ripple"></div>
+                        </a>
+                        
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/eng-mahmoud-ezzat/" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/galaxythereal" class="social-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://kaggle.com/galaxythereal" class="social-link" target="_blank">
+                                <i class="fab fa-kaggle"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual" data-aos="fade-left" data-aos-delay="600">
+                    <div class="profile-container">
+                        <div class="profile-image-wrapper">
+                            <div class="profile-image">
+                                <img src="assets/images/mahmoud-profile.jpg" alt="Mahmoud Ezzat Ibrahim" />
+                                <div class="image-overlay"></div>
+                            </div>
+                            <div class="profile-rings">
+                                <div class="ring ring-1"></div>
+                                <div class="ring ring-2"></div>
+                                <div class="ring ring-3"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-elements">
+                            <div class="floating-card tensorflow" data-tooltip="TensorFlow">
+                                <img src="assets/icons/tensorflow.svg" alt="TensorFlow">
+                            </div>
+                            <div class="floating-card python" data-tooltip="Python">
+                                <img src="assets/icons/python.svg" alt="Python">
+                            </div>
+                            <div class="floating-card opencv" data-tooltip="OpenCV">
+                                <img src="assets/icons/opencv.svg" alt="OpenCV">
+                            </div>
+                            <div class="floating-card embedded" data-tooltip="Embedded C">
+                                <img src="assets/icons/c.svg" alt="C Programming">
+                            </div>
+                            <div class="floating-card qnx" data-tooltip="QNX RTOS">
+                                <img src="assets/icons/qnx.svg" alt="QNX">
+                            </div>
+                            <div class="floating-card linux" data-tooltip="Embedded Linux">
+                                <img src="assets/icons/linux.svg" alt="Linux">
+                            </div>
+                        </div>
+                        
+                        <div class="tech-orbits">
+                            <div class="orbit orbit-1">
+                                <div class="orbit-item">AI/ML</div>
+                            </div>
+                            <div class="orbit orbit-2">
+                                <div class="orbit-item">Embedded</div>
+                            </div>
+                            <div class="orbit orbit-3">
+                                <div class="orbit-item">TinyML</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="1400">
+                <div class="scroll-wheel">
+                    <div class="scroll-dot"></div>
+                </div>
+                <span class="scroll-text">Scroll to explore</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Get to know me</span>
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">
+                    Passionate about bridging the gap between artificial intelligence and embedded systems
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-info" data-aos="fade-right">
+                    <div class="info-card glass-morphism">
+                        <div class="info-header">
+                            <div class="info-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <h3>My Journey</h3>
+                        </div>
+                        
+                        <div class="info-content">
+                            <p>
+                                Currently pursuing my Computer Engineering degree at <strong>Menoufia University</strong> 
+                                with a <strong>3.54 GPA</strong>, I've dedicated myself to mastering the convergence of 
+                                AI/ML and embedded systems. My expertise spans from deploying neural networks on 
+                                microcontrollers to developing real-time operating systems.
+                            </p>
+                            
+                            <p>
+                                As a <strong>Harvard-certified TinyML developer</strong>, I've successfully implemented 
+                                machine learning models on resource-constrained devices, achieving remarkable results 
+                                like <strong>93.3% accuracy</strong> in EEG classification and <strong>99.2% precision</strong> 
+                                in automated optical mark recognition systems.
+                            </p>
+                            
+                            <div class="journey-highlights">
+                                <div class="highlight-item">
+                                    <i class="fas fa-brain"></i>
+                                    <span>Brain-Computer Interface Expert</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-microchip"></i>
+                                    <span>Embedded Systems Specialist</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-award"></i>
+                                    <span>Competition Finalist</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Team Leadership Experience</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="education-timeline" data-aos="fade-right" data-aos-delay="200">
+                        <h3 class="timeline-title">Education & Certifications</h3>
+                        
+                        <div class="timeline">
+                            <div class="timeline-item active">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">Oct 2021 - Jul 2026</div>
+                                    <h4>Bachelor of Computer Engineering</h4>
+                                    <p>Menoufia University, Faculty of Electronic Engineering</p>
+                                    <div class="timeline-meta">
+                                        <span class="gpa">GPA: 3.54/4.00</span>
+                                        <span class="status">In Progress</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">Jun 2025</div>
+                                    <h4>Professional Certificate in TinyML</h4>
+                                    <p>Harvard University (edX Platform)</p>
+                                    <div class="timeline-meta">
+                                        <span class="highlight">4-month Program</span>
+                                        <span class="certified">Certified</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">May 2025</div>
+                                    <h4>Real-Time Programming for QNX OS</h4>
+                                                                        <p>QNX Certification Program</p>
+                                    <div class="timeline-meta">
+                                        <span class="highlight">80-hour Training</span>
+                                        <span class="certified">Certified</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">Dec 2024</div>
+                                    <h4>Embedded Linux Diploma</h4>
+                                    <p>Orange Digital Center & AMIT</p>
+                                    <div class="timeline-meta">
+                                        <span class="highlight">96-hour Training</span>
+                                        <span class="certified">Completed</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-date">Sep 2024</div>
+                                    <h4>AI Summer Training Diploma</h4>
+                                    <p>Information Technology Institute (ITI)</p>
+                                    <div class="timeline-meta">
+                                        <span class="highlight">120-hour Training</span>
+                                        <span class="certified">Completed</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="skills-visualization">
+                        <div class="skills-radar">
+                            <canvas id="skillsRadar" width="400" height="400"></canvas>
+                            <div class="radar-labels">
+                                <div class="label label-ai">AI/ML</div>
+                                <div class="label label-embedded">Embedded</div>
+                                <div class="label label-cv">Computer Vision</div>
+                                <div class="label label-rtos">RTOS</div>
+                                <div class="label label-firmware">Firmware</div>
+                                <div class="label label-leadership">Leadership</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="achievement-grid">
+                        <div class="achievement-mini">
+                            <div class="achievement-number">93.3%</div>
+                            <div class="achievement-text">EEG Classification</div>
+                        </div>
+                        <div class="achievement-mini">
+                            <div class="achievement-number">99.2%</div>
+                            <div class="achievement-text">OMR Accuracy</div>
+                        </div>
+                        <div class="achievement-mini">
+                            <div class="achievement-number">120+</div>
+                            <div class="achievement-text">Team Members</div>
+                        </div>
+                        <div class="achievement-mini">
+                            <div class="achievement-number">900%</div>
+                            <div class="achievement-text">Funding Increase</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">What I do best</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <p class="section-subtitle">
+                    Specialized skills in cutting-edge technologies and methodologies
+                </p>
+            </div>
+            
+            <div class="expertise-grid">
+                <!-- AI/ML & TinyML -->
+                <div class="expertise-card ai-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-background">
+                        <div class="bg-pattern ai-pattern"></div>
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="card-title">
+                            <h3>AI/ML & TinyML</h3>
+                            <span class="card-badge harvard">Harvard Certified</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <p>
+                            Expert in deploying machine learning models on microcontrollers and edge devices. 
+                            Harvard-certified in TinyML with hands-on experience in TensorFlow Lite/Micro 
+                            and embedded AI applications.
+                        </p>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Frameworks</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">TensorFlow</span>
+                                    <span class="tech-tag">PyTorch</span>
+                                    <span class="tech-tag">Keras</span>
+                                    <span class="tech-tag">Scikit-learn</span>
+                                    <span class="tech-tag">TensorFlow Lite/Micro</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-category">
+                                <h4>Specializations</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Neural Networks</span>
+                                    <span class="tech-tag">Computer Vision</span>
+                                    <span class="tech-tag">Signal Processing</span>
+                                    <span class="tech-tag">Edge AI</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expertise-metrics">
+                            <div class="metric">
+                                <div class="metric-value">93.3%</div>
+                                <div class="metric-label">Best EEG Accuracy</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">0.34</div>
+                                <div class="metric-label">Real-time Factor</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Embedded Systems -->
+                <div class="expertise-card embedded-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-background">
+                        <div class="bg-pattern embedded-pattern"></div>
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="card-title">
+                            <h3>Embedded Systems</h3>
+                            <span class="card-badge expert">Expert Level</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <p>
+                            Proficient in embedded systems design with MISRA-C compliant firmware development, 
+                            real-time operating systems, and low-level hardware programming for various 
+                            microcontroller architectures.
+                        </p>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Microcontrollers</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">ARM Cortex</span>
+                                    <span class="tech-tag">AVR</span>
+                                    <span class="tech-tag">PIC</span>
+                                    <span class="tech-tag">ATMega32</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-category">
+                                <h4>Protocols & Interfaces</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">I2C</span>
+                                    <span class="tech-tag">SPI</span>
+                                    <span class="tech-tag">UART</span>
+                                    <span class="tech-tag">CAN Bus</span>
+                                    <span class="tech-tag">LIN</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expertise-metrics">
+                            <div class="metric">
+                                <div class="metric-value">MISRA-C</div>
+                                <div class="metric-label">Compliant Code</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">Real-time</div>
+                                <div class="metric-label">Systems Expert</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Real-Time Operating Systems -->
+                <div class="expertise-card rtos-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card-background">
+                        <div class="bg-pattern rtos-pattern"></div>
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <div class="card-title">
+                            <h3>Real-Time OS</h3>
+                            <span class="card-badge certified">QNX Certified</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <p>
+                            Certified in QNX real-time programming with expertise in FreeRTOS and embedded Linux. 
+                            Specialized in developing multi-threaded applications with strict timing requirements 
+                            and fault-tolerant systems.
+                        </p>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Operating Systems</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">QNX Neutrino</span>
+                                    <span class="tech-tag">FreeRTOS</span>
+                                    <span class="tech-tag">Embedded Linux</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-category">
+                                <h4>Programming APIs</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">POSIX</span>
+                                    <span class="tech-tag">QNX-specific APIs</span>
+                                    <span class="tech-tag">Linux Kernel Modules</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expertise-metrics">
+                            <div class="metric">
+                                <div class="metric-value">80h</div>
+                                <div class="metric-label">QNX Training</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">Multi-threaded</div>
+                                <div class="metric-label">Applications</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Computer Vision -->
+                <div class="expertise-card cv-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="card-background">
+                        <div class="bg-pattern cv-pattern"></div>
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="card-title">
+                            <h3>Computer Vision</h3>
+                            <span class="card-badge advanced">Advanced</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <p>
+                            Advanced computer vision expertise with focus on medical imaging, optical mark recognition, 
+                            and real-time image processing. Achieved industry-level accuracy in automated systems 
+                            with optimized processing pipelines.
+                        </p>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Libraries & Tools</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">OpenCV</span>
+                                    <span class="tech-tag">PIL/Pillow</span>
+                                    <span class="tech-tag">Scikit-image</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-category">
+                                <h4>Techniques</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Feature Extraction</span>
+                                    <span class="tech-tag">Image Segmentation</span>
+                                    <span class="tech-tag">Object Detection</span>
+                                    <span class="tech-tag">Medical Imaging</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expertise-metrics">
+                            <div class="metric">
+                                <div class="metric-value">99.2%</div>
+                                <div class="metric-label">OMR Accuracy</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">2s</div>
+                                <div class="metric-label">Processing Time</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Leadership & Project Management -->
+                <div class="expertise-card leadership-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="card-background">
+                        <div class="bg-pattern leadership-pattern"></div>
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="card-title">
+                            <h3>Leadership</h3>
+                            <span class="card-badge proven">Proven Track Record</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <p>
+                            Demonstrated leadership experience as Team President of Enactus Menoufia University, 
+                            managing 120+ members and securing multiple awards. Proven ability to drive technical 
+                            teams and deliver complex projects.
+                        </p>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Leadership Skills</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Team Management</span>
+                                    <span class="tech-tag">Strategic Planning</span>
+                                    <span class="tech-tag">Cross-functional Collaboration</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-category">
+                                <h4>Achievements</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">GIZ Award Winner</span>
+                                    <span class="tech-tag">Juhayna Sustainability Award</span>
+                                    <span class="tech-tag">900% Funding Increase</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expertise-metrics">
+                            <div class="metric">
+                                <div class="metric-value">120+</div>
+                                <div class="metric-label">Team Members</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">95%</div>
+                                <div class="metric-label">Retention Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Development Tools -->
+                <div class="expertise-card tools-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="card-background">
+                        <div class="bg-pattern tools-pattern"></div>
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="card-title">
+                            <h3>Development Tools</h3>
+                            <span class="card-badge proficient">Proficient</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-content">
+                        <p>
+                            Proficient with modern development tools and environments for embedded systems, 
+                            AI/ML development, and collaborative software development. Experienced with 
+                            cloud-based ML platforms and debugging tools.
+                        </p>
+                        
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>IDEs & Editors</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">VSCode</span>
+                                    <span class="tech-tag">Eclipse</span>
+                                    <span class="tech-tag">Jupyter</span>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-category">
+                                <h4>Platforms & Cloud</h4>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Google Colab</span>
+                                    <span class="tech-tag">Kaggle</span>
+                                    <span class="tech-tag">Git</span>
+                                    <span class="tech-tag">GDB Debugger</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expertise-metrics">
+                            <div class="metric">
+                                <div class="metric-value">Version</div>
+                                <div class="metric-label">Control Expert</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">Cloud</div>
+                                <div class="metric-label">ML Platforms</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">My work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">
+                    Real-world applications showcasing technical excellence and innovation
+                </p>
+            </div>
+            
+            <div class="projects-filter" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">
+                    <span>All Projects</span>
+                    <div class="btn-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="ai-ml">
+                    <span>AI/ML</span>
+                    <div class="btn-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="embedded">
+                    <span>Embedded</span>
+                    <div class="btn-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="cv">
+                    <span>Computer Vision</span>
+                    <div class="btn-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="competition">
+                    <span>Competitions</span>
+                    <div class="btn-indicator"></div>
+                </button>
+            </div>
+            
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1: Brain-Computer Interface -->
+                <div class="project-card featured" data-category="ai-ml competition" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="assets/images/projects/bci-eeg.jpg" alt="Brain-Computer Interface">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <div class="project-links">
+                                    <a href="https://github.com/galaxythereal/eeg-classification" class="project-link github" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    <a href="#" class="project-link demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Demo</span>
+                                    </a>
+                                    <a href="#" class="project-link paper">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span>Paper</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge competition-badge">
+                            <i class="fas fa-trophy"></i>
+                            <span>MTC-AIC3 Finalist</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-category">AI/ML • Competition</div>
+                            <h3 class="project-title">Brain-Computer Interface for EEG Classification</h3>
+                            <div class="project-date">July 2025</div>
+                        </div>
+                        
+                        <p class="project-description">
+                                                        Advanced EEG signal processing system achieving 93.3% accuracy on 4-class 
+                            SSVEP and 82.0% on motor imagery classification. Engineered multi-scale 
+                            temporal-spatial features using advanced signal processing techniques and 
+                            developed attention-augmented FEEGNet architecture for real-time inference.
+                        </p>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag primary">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Signal Processing</span>
+                            <span class="tech-tag">CCA</span>
+                            <span class="tech-tag">TRCA</span>
+                            <span class="tech-tag">Riemannian Geometry</span>
+                        </div>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">93.3%</span>
+                                    <span class="metric-label">SSVEP Accuracy</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">0.34</span>
+                                    <span class="metric-label">Real-time Factor</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">8-channel</span>
+                                    <span class="metric-label">EEG System</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2: Automated OMR System -->
+                <div class="project-card" data-category="cv ai-ml" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <img src="assets/images/projects/omr-system.jpg" alt="Automated OMR System">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <div class="project-links">
+                                    <a href="https://github.com/galaxythereal/automated-omr" class="project-link github" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    <a href="#" class="project-link demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge innovation-badge">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Faculty Innovation</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-category">Computer Vision • AI/ML</div>
+                            <h3 class="project-title">Automated OMR System</h3>
+                            <div class="project-date">December 2024</div>
+                        </div>
+                        
+                        <p class="project-description">
+                            Revolutionary optical mark recognition system achieving 99.2% accuracy for 
+                            automated exam grading. Implemented CNN-based bubble detection with perspective 
+                            transformation, reducing grading time by 90% with processing under 2 seconds 
+                            per sheet.
+                        </p>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag primary">Python</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">CNN</span>
+                        </div>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-percentage"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">99.2%</span>
+                                    <span class="metric-label">Accuracy</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">90%</span>
+                                    <span class="metric-label">Time Reduction</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-stopwatch"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">&lt;2s</span>
+                                    <span class="metric-label">Processing Time</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Brain Tumor Classification -->
+                <div class="project-card" data-category="ai-ml cv" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-image">
+                        <img src="assets/images/projects/brain-tumor.jpg" alt="Brain Tumor Classification">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <div class="project-links">
+                                    <a href="https://github.com/galaxythereal/brain-tumor-classification" class="project-link github" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    <a href="https://kaggle.com/galaxythereal/brain-tumor-ml" class="project-link kaggle" target="_blank">
+                                        <i class="fab fa-kaggle"></i>
+                                        <span>Kaggle</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge medical-badge">
+                            <i class="fas fa-heartbeat"></i>
+                            <span>Medical AI</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-category">Medical AI • Machine Learning</div>
+                            <h3 class="project-title">Brain Tumor Classification System</h3>
+                            <div class="project-date">May 2024</div>
+                        </div>
+                        
+                        <p class="project-description">
+                            Intelligent medical imaging system achieving 91.3% accuracy on MRI brain tumor 
+                            classification using ensemble methods. Extracted 170-dimensional feature vectors 
+                            combining LBP, HOG, Gabor filters, and morphological features for robust classification.
+                        </p>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag primary">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">SVM</span>
+                            <span class="tech-tag">Random Forest</span>
+                            <span class="tech-tag">Feature Engineering</span>
+                        </div>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">91.3%</span>
+                                    <span class="metric-label">Classification Accuracy</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">170D</span>
+                                    <span class="metric-label">Feature Vector</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4: Medical Image Segmentation -->
+                <div class="project-card" data-category="ai-ml cv" data-aos="fade-up" data-aos-delay="500">
+                    <div class="project-image">
+                        <img src="assets/images/projects/unet-segmentation.jpg" alt="Medical Image Segmentation">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <div class="project-links">
+                                    <a href="https://github.com/galaxythereal/unet-brain-segmentation" class="project-link github" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    <a href="#" class="project-link demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge research-badge">
+                            <i class="fas fa-microscope"></i>
+                            <span>Research Project</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-category">Deep Learning • Medical Imaging</div>
+                            <h3 class="project-title">Medical Image Segmentation with U-Net</h3>
+                            <div class="project-date">April 2024</div>
+                        </div>
+                        
+                        <p class="project-description">
+                            Advanced deep learning system for brain tumor segmentation achieving 98.8% 
+                            accuracy on 3,929 MRI scans. Implemented custom data pipeline with real-time 
+                            augmentation, reducing overfitting by 20% through innovative preprocessing techniques.
+                        </p>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag primary">TensorFlow/Keras</span>
+                            <span class="tech-tag">Deep Learning</span>
+                            <span class="tech-tag">U-Net</span>
+                            <span class="tech-tag">Data Augmentation</span>
+                            <span class="tech-tag">Medical Imaging</span>
+                        </div>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-crosshairs"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">98.8%</span>
+                                    <span class="metric-label">Segmentation Accuracy</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-images"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">3,929</span>
+                                    <span class="metric-label">MRI Scans</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">20%</span>
+                                    <span class="metric-label">Overfitting Reduction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5: Smart Home Automation -->
+                <div class="project-card" data-category="embedded" data-aos="fade-up" data-aos-delay="600">
+                    <div class="project-image">
+                        <img src="assets/images/projects/smart-home.jpg" alt="Smart Home System">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <div class="project-links">
+                                    <a href="https://github.com/galaxythereal/smart-home-atmega32" class="project-link github" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    <a href="#" class="project-link demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge embedded-badge">
+                            <i class="fas fa-microchip"></i>
+                            <span>Embedded Systems</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-category">Embedded Systems • IoT</div>
+                            <h3 class="project-title">Smart Home Automation System</h3>
+                            <div class="project-date">August 2023</div>
+                        </div>
+                        
+                        <p class="project-description">
+                            Comprehensive embedded control system integrating environmental sensors and 
+                            actuators with high reliability. Features fault-tolerant firmware with watchdog 
+                            mechanisms and optimized power consumption through intelligent sleep modes.
+                        </p>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag primary">C</span>
+                            <span class="tech-tag">ATMega32</span>
+                            <span class="tech-tag">RTOS</span>
+                            <span class="tech-tag">Embedded Systems</span>
+                            <span class="tech-tag">Sensor Integration</span>
+                        </div>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">Fault-tolerant</span>
+                                    <span class="metric-label">Firmware</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-battery-half"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">Optimized</span>
+                                    <span class="metric-label">Power Consumption</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6: Kernel Monitor -->
+                <div class="project-card" data-category="embedded" data-aos="fade-up" data-aos-delay="700">
+                    <div class="project-image">
+                        <img src="assets/images/projects/kernel-monitor.jpg" alt="Kernel Monitor Project">
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <div class="project-links">
+                                    <a href="https://github.com/galaxythereal/kernel-monitor" class="project-link github" target="_blank">
+                                        <i class="fab fa-github"></i>
+                                        <span>Code</span>
+                                    </a>
+                                    <a href="#" class="project-link demo">
+                                        <i class="fas fa-external-link-alt"></i>
+                                        <span>Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-badge linux-badge">
+                            <i class="fab fa-linux"></i>
+                            <span>Linux Kernel</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-category">Linux • System Programming</div>
+                            <h3 class="project-title">Kernel Monitor Project</h3>
+                            <div class="project-date">February 2024</div>
+                        </div>
+                        
+                        <p class="project-description">
+                            Advanced Linux kernel module for collecting system metrics including CPU usage, 
+                            memory statistics, and task details. Features user-space application displaying 
+                            real-time kernel information with minimal system overhead.
+                        </p>
+                        
+                        <div class="project-tech">
+                            <span class="tech-tag primary">C</span>
+                            <span class="tech-tag">Linux Kernel Module</span>
+                            <span class="tech-tag">User-space Application</span>
+                            <span class="tech-tag">System Programming</span>
+                        </div>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">Real-time</span>
+                                    <span class="metric-label">Monitoring</span>
+                                </div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-icon">
+                                    <i class="fas fa-feather-alt"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span class="metric-value">Minimal</span>
+                                    <span class="metric-label">Overhead</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-cta" data-aos="fade-up" data-aos-delay="800">
+                <div class="cta-content">
+                    <h3>Interested in collaborating?</h3>
+                    <p>Check out my complete portfolio on GitHub or get in touch to discuss potential projects.</p>
+                    <div class="cta-buttons">
+                        <a href="https://github.com/galaxythereal" class="cta-button primary" target="_blank">
+                            <i class="fab fa-github"></i>
+                            <span>View All Projects</span>
+                        </a>
+                        <a href="#contact" class="cta-button secondary">
+                            <i class="fas fa-envelope"></i>
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Recognition</span>
+                <h2 class="section-title">Awards & Achievements</h2>
+                <p class="section-subtitle">
+                    Recognition for excellence in engineering, leadership, and innovation
+                </p>
+            </div>
+            
+            <div class="achievements-grid">
+                <!-- Academic Excellence -->
+                <div class="achievement-card academic" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="achievement-background">
+                        <div class="bg-shape academic-shape"></div>
+                    </div>
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Harvard TinyML Certification</h3>
+                        <p class="achievement-date">June 2025</p>
+                        <p class="achievement-description">
+                            Completed prestigious 4-month Professional Certificate program in 
+                            Tiny Machine Learning from Harvard University via edX platform.
+                        </p>
+                        <div class="achievement-meta">
+                            <span class="meta-tag">4-Month Program</span>
+                            <span class="meta-tag">Harvard University</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Competition Success -->
+                <div class="achievement-card competition" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="achievement-background">
+                        <div class="bg-shape competition-shape"></div>
+                    </div>
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>MTC-AIC3 EEG AI Competition Finalist</h3>
+                        <p class="achievement-date">2025</p>
+                                                <p class="achievement-description">
+                            Achieved top-tier performance in 4-class EEG and motor imagery classification 
+                            using deep learning and Riemannian feature extraction. Publication in preparation.
+                        </p>
+                        <div class="achievement-meta">
+                            <span class="meta-tag">93.3% Accuracy</span>
+                            <span class="meta-tag">Finalist Position</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Leadership Excellence -->
+                <div class="achievement-card leadership" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="achievement-background">
+                        <div class="bg-shape leadership-shape"></div>
+                    </div>
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>GIZ Agribusiness First Place Award</h3>
+                        <p class="achievement-date">2024</p>
+                        <p class="achievement-description">
+                            Led 120+ member Enactus team to victory against 55+ university teams, 
+                            demonstrating exceptional leadership and project management skills.
+                        </p>
+                        <div class="achievement-meta">
+                            <span class="meta-tag">120+ Team Members</span>
+                            <span class="meta-tag">55+ Competitors</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sustainability Recognition -->
+                <div class="achievement-card sustainability" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="achievement-background">
+                        <div class="bg-shape sustainability-shape"></div>
+                    </div>
+                    <div class="achievement-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Juhayna Sustainability Award</h3>
+                        <p class="achievement-date">2024</p>
+                        <p class="achievement-description">
+                            Recognized for innovative sustainable solutions and environmental impact 
+                            through Enactus projects focused on economic empowerment.
+                        </p>
+                        <div class="achievement-meta">
+                            <span class="meta-tag">Sustainability Focus</span>
+                            <span class="meta-tag">Economic Impact</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Technical Certification -->
+                <div class="achievement-card technical" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="achievement-background">
+                        <div class="bg-shape technical-shape"></div>
+                    </div>
+                    <div class="achievement-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>QNX Real-Time Programming Certification</h3>
+                        <p class="achievement-date">May 2025</p>
+                        <p class="achievement-description">
+                            Completed intensive 80-hour technical training in QNX microkernel architecture 
+                            and multi-threaded real-time application development.
+                        </p>
+                        <div class="achievement-meta">
+                            <span class="meta-tag">80-Hour Training</span>
+                            <span class="meta-tag">QNX Certified</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Academic Performance -->
+                <div class="achievement-card academic-performance" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="achievement-background">
+                        <div class="bg-shape performance-shape"></div>
+                    </div>
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="achievement-content">
+                        <h3>High Academic Performance</h3>
+                        <p class="achievement-date">2021 - Present</p>
+                        <p class="achievement-description">
+                            Maintained strong academic standing with 3.54 GPA while pursuing demanding 
+                            Computer Engineering curriculum at Menoufia University.
+                        </p>
+                        <div class="achievement-meta">
+                            <span class="meta-tag">3.54 GPA</span>
+                            <span class="meta-tag">Consistent Performance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Achievement Stats -->
+            <div class="achievement-stats" data-aos="fade-up" data-aos-delay="700">
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-count="6">0</div>
+                            <div class="stat-label">Major Awards</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">Professional Certifications</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-count="120">0</div>
+                            <div class="stat-label">Team Members Led</div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-count="900">0</div>
+                            <div class="stat-label">% Funding Increase</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Let's connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">
+                    Ready to collaborate on innovative projects or discuss opportunities
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-intro">
+                        <h3>Let's Build Something Amazing Together</h3>
+                        <p>
+                            I'm always excited to discuss new opportunities in AI/ML, embedded systems, 
+                            and innovative engineering projects. Whether you're looking for an intern, 
+                            a collaborator, or just want to chat about the latest in TinyML and 
+                            brain-computer interfaces, I'd love to hear from you!
+                        </p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:mahmoudezzat.ebrahim@gmail.com">mahmoudezzat.ebrahim@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:+201060997561">(+20) 106 099 7561</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <span>Hadayek Al Ahram, Giza, Egypt</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Availability</h4>
+                                <span>Open for internships & collaborations</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-profiles">
+                        <h4>Connect with me</h4>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/eng-mahmoud-ezzat/" class="social-link linkedin" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/galaxythereal" class="social-link github" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://kaggle.com/galaxythereal" class="social-link kaggle" target="_blank">
+                                <i class="fab fa-kaggle"></i>
+                                <span>Kaggle</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form glass-morphism" id="contactForm">
+                        <div class="form-header">
+                            <h3>Send me a message</h3>
+                            <p>I'll get back to you within 24 hours</p>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <div class="input-focus-border"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <div class="input-focus-border"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="input-focus-border"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company/Organization</label>
+                            <input type="text" id="company" name="company">
+                            <div class="input-focus-border"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Please select a subject</option>
+                                <option value="internship">Internship Opportunity</option>
+                                <option value="collaboration">Project Collaboration</option>
+                                <option value="research">Research Partnership</option>
+                                <option value="consultation">Technical Consultation</option>
+                                <option value="speaking">Speaking Engagement</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="input-focus-border"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project, opportunity, or any questions you have..."></textarea>
+                            <div class="input-focus-border"></div>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span class="checkbox-custom"></span>
+                                <span class="checkbox-text">Subscribe to updates about my projects and achievements</span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <div class="btn-icon">
+                                <i class="fas fa-paper-plane"></i>
+                            </div>
+                            <div class="btn-loader">
+                                <div class="loader-spinner"></div>
+                            </div>
+                        </button>
+                        
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <span class="logo-initials">MEI</span>
+                            <div class="logo-text">
+                                <span class="logo-name">Mahmoud Ezzat Ibrahim</span>
+                                <span class="logo-subtitle">Computer Engineering Student</span>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Passionate about bridging the gap between AI/ML and embedded systems. 
+                            Harvard-certified TinyML developer specializing in brain-computer interfaces 
+                            and edge computing solutions.
+                        </p>
+                        <div class="footer-certifications">
+                            <div class="cert-badge">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Harvard TinyML Certified</span>
+                            </div>
+                            <div class="cert-badge">
+                                <i class="fas fa-cogs"></i>
+                                <span>QNX RTOS Certified</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="footer-section">
+                            <h4>Navigation</h4>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#expertise">Expertise</a></li>
+                                <li><a href="#projects">Projects</a></li>
+                                <li><a href="#achievements">Achievements</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h4>Expertise</h4>
+                            <ul>
+                                <li><a href="#expertise">AI/ML & TinyML</a></li>
+                                <li><a href="#expertise">Embedded Systems</a></li>
+                                <li><a href="#expertise">Computer Vision</a></li>
+                                <li><a href="#expertise">Real-Time OS</a></li>
+                                <li><a href="#expertise">Brain-Computer Interface</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h4>Connect</h4>
+                            <ul>
+                                <li><a href="https://linkedin.com/in/eng-mahmoud-ezzat/" target="_blank">LinkedIn</a></li>
+                                <li><a href="https://github.com/galaxythereal" target="_blank">GitHub</a></li>
+                                <li><a href="https://kaggle.com/galaxythereal" target="_blank">Kaggle</a></li>
+                                <li><a href="mailto:mahmoudezzat.ebrahim@gmail.com">Email</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h4>Resources</h4>
+                            <ul>
+                                <li><a href="assets/resume/Mahmoud_Ezzat_Ibrahim_Resume.pdf" target="_blank">Download CV</a></li>
+                                <li><a href="#projects">Project Portfolio</a></li>
+                                <li><a href="#achievements">Certifications</a></li>
+                                <li><a href="#contact">Collaboration Inquiry</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="footer-copyright">
+                        <p>&copy; 2025 Mahmoud Ezzat Ibrahim. All rights reserved.</p>
+                        <p>Crafted with passion for innovation and excellence in engineering.</p>
+                    </div>
+                    
+                    <div class="footer-social">
+                        <a href="https://linkedin.com/in/eng-mahmoud-ezzat/" class="social-icon" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/galaxythereal" class="social-icon" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://kaggle.com/galaxythereal" class="social-icon" target="_blank">
+                            <i class="fab fa-kaggle"></i>
+                        </a>
+                        <a href="mailto:mahmoudezzat.ebrahim@gmail.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/particles-config.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>
